@@ -1,0 +1,276 @@
+.teacherDash {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  box-sizing: border-box;
+  position: relative;
+  left: 280px;
+  top: 80px;
+}
+
+.teacher-left {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.teacher-right {
+  width: 340px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.teacher-banner {
+  width: 786px;
+  height: 130px;
+  background-color: #c4c4c4;
+  padding: 16px;
+  border-radius: 15px;
+}
+
+.teacher-cards {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.teacher-chart-row {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+}
+
+.teacher-chart-box {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.teacher-chart-box:first-child {
+  width: 320px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.performance {
+  flex: 1;
+}
+
+.chart-body {
+  width: 100%;
+  height: 260px;
+  border: 2px dashed #d8d8d8;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.calendar-box {
+  width: 100%;
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.calendar {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.agenda-box {
+  width: 100%;
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.teacher-card {
+  background-color: #ffffff;
+}
+.teacher-right {
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  left: 830px;
+  bottom: 250px;
+}
+
+.calendar-box,
+.agenda-box {
+  background: #fff;
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.calendar-header h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #242424;
+}
+
+.arrow {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #e6e6e6;
+  border-radius: 50%;
+  background: #fff;
+  color: #666;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.week-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 12px;
+}
+
+.week-days span {
+  text-align: center;
+  font-size: 13px;
+  color: #9a9a9a;
+}
+
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+}
+
+.calendar-days span {
+  width: 34px;
+  height: 34px;
+  margin: auto;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  color: #333;
+}
+
+.disable {
+  color: #c9c9c9 !important;
+}
+
+.active-day {
+  background: #c6ecff;
+  color: #2196f3;
+  font-weight: 600;
+}
+
+.agenda-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 28px 0 18px;
+}
+
+.agenda-header h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #242424;
+}
+
+.more-btn {
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  color: #999;
+  cursor: pointer;
+}
+
+.agenda-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 14px;
+  border: 1px solid #ededed;
+}
+
+.blue {
+  border-top: 4px solid #bde7ff;
+}
+
+.purple {
+  border-top: 4px solid #d7c8ff;
+}
+
+.yellow {
+  border-top: 4px solid #ffd54d;
+}
+
+.agenda-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.agenda-top small {
+  font-size: 12px;
+  color: #8a8a8a;
+}
+
+.agenda-top span {
+  font-size: 12px;
+  color: #9a9a9a;
+}
+
+.agenda-card h3 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #242424;
+}
+.scores {
+  width: 584px;
+  height: 374px;
+  border-radius: 14px;
+  padding: 16px;
+  gap: 20px;
+  background-color: #ffffff;
+  position: relative;
+  bottom: 850px;
+  left: 200px;
+}
+
+.customs {
+  width: 281px;
+  height: 230px;
+  border-radius: 14px;
+  padding: 16px;
+  gap: 20px;
+  background-color: #ffffff;
+  position: relative;
+  bottom: 1200px;
+  right: 40px;
+}
+.smss {
+  position: relative;
+  bottom: 1200px;
+  right: 270px;
+}
+.zoom {
+  width: 586px;
+  height: 396px;
+  position: relative;
+  left: 300px;
+  bottom: 1800px;
+}

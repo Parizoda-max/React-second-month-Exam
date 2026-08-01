@@ -1,0 +1,193 @@
+.dashbord {
+  width: 100wh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  left: 250px;
+  top: 100px;
+}
+
+.card-price {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 16px;
+}
+
+.student,
+.teacher,
+.staffs,
+.awards {
+  flex: 1;
+  min-width: 170px;
+  height: 128px;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.student {
+  background-color: #cfceff;
+}
+
+.teacher {
+  background-color: #fae27c;
+}
+
+.staffs {
+  background-color: #cfceff;
+}
+
+.awards {
+  background-color: #fae27c;
+}
+
+.degree {
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  display: flex;
+}
+
+.degree small {
+  border-radius: 90px;
+  padding: 2px 8px;
+  gap: 3px;
+  background-color: #ffffff;
+  color: #00997e;
+  display: flex;
+  font-size: 12px;
+}
+
+.student-price b,
+.teacher-price b,
+.staff-price b,
+.award-price b {
+  color: #242424;
+  font-size: 24px;
+  display: block;
+}
+
+.student-price p,
+.teacher-price p,
+.staff-price p,
+.award-price p {
+  color: #242424;
+  font-size: 14px;
+  margin: 0;
+}
+
+.charts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+}
+
+.radial {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  flex: 1;
+  min-width: 280px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.child {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.child h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.point {
+  width: 20px;
+  height: auto;
+  cursor: pointer;
+}
+
+.column {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  flex: 2;
+  min-width: 320px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.attendance {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.btn {
+  display: flex;
+  gap: 8px;
+}
+
+.btn button {
+  padding: 6px 12px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.income {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+}
+
+.incomes {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  flex: 2;
+  min-width: 320px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.calendar {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 10px;
+  flex: 1;
+  min-width: 300px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.message {
+  flex: 1;
+  min-width: 300px;
+}
+
+.table {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 10px;
+  flex: 2;
+  min-width: 320px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.activite img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
